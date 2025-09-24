@@ -1,0 +1,10 @@
+# Ignore joblib embeddings
+*.joblib
+
+# Ignore entire folders
+jsons/
+audios/
+videos/
+
+# Ignore text files
+*.txt
