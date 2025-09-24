@@ -15,6 +15,6 @@ Use the file preprocess_json to convert the json files to a dataframe with Embed
 
 Read the joblib file and load it into the memory. Then create a relevant prompt as per the user query and feed it to the LLM
 
-##Tip
+## Tip
 - For better performance and lower computation requirements, consider using a smaller LLM model such as LLaMA 3.2.
 - Large models require heavy computational resources and slower execution, especially for local deployment.
